@@ -4,4 +4,4 @@ Web de Lazo, partido en proyecto.
 
 - `index.html`: la página web
 - `logo.png`: el logo
-- `Lazo_ideario_v5.pdf`: ideario y propuesta de Estatutos (borrador para debate)
+- `Lazo_ideario_v7.pdf`: ideario y propuesta de Estatutos (borrador para debate)
